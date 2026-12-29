@@ -207,3 +207,36 @@ footer {
   font-size: 0.85rem;
   color: #7f8c8d;
 }
+/* Responsive Design for Mobile & Small Screens */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  /* Stack form fields vertically on small screens */
+  .task-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-add {
+    width: 100%;
+  }
+
+  /* Stack task items nicely on mobile */
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .task-meta {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+}
